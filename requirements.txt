@@ -1,0 +1,7 @@
+﻿flask
+flask-htmx
+azure-cosmos
+azure-storage-queue
+azure-core
+azure-ai-textanalytics
+gunicorn
